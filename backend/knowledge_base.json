@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "tag": "explanation_echogenic_halo",
+      "patterns": ["What is Echogenic Halo?", "Explain Echogenic Halo", "define echogenic halo"],
+      "responses": [
+        "An **Echogenic Halo** refers to a ring-like area of increased echo intensity (brightness) surrounding a nodule or mass on an ultrasound. It can be a sign of malignancy or inflammation, but requires clinical correlation. In this tool, it is one of the features used by the MedCLIP model."
+      ]
+    },
+    {
+      "tag": "explanation_margin_type",
+      "patterns": ["What is Margin Type?", "Explain Margin Type", "define margin type"],
+      "responses": [
+        "**Margin Type** describes the edge or border of a mass. Common types include 'Circumscribed' (well-defined), 'Indistinct' (fuzzy), 'Angular', 'Microlobulated', or 'Spiculated' (spiky). Irregular margins are often associated with higher suspicion scores."
+      ]
+    },
+    {
+      "tag": "explanation_tissue_composition",
+      "patterns": ["What is Tissue Composition?", "Explain Tissue Composition", "define tissue composition"],
+      "responses": [
+        "**Tissue Composition** refers to the physical makeup of the breast tissue, such as fatty, glandular, or dense fibrous tissue. This affects how ultrasound waves travel and how masses appear."
+      ]
+    },
+    {
+      "tag": "explanation_confidence_score",
+      "patterns": ["What does the confidence score mean?", "Explain confidence score"],
+      "responses": [
+        "The **Confidence Score** indicates the model's certainty in its prediction. It is a value between 0 and 1 (or 0% to 100%). A higher score means the model is more certain based on the provided inputs. Note: This is a statistical probability, not a medical diagnosis."
+      ]
+    },
+    {
+      "tag": "disclaimer",
+      "patterns": ["Is this a diagnosis?", "Do I have cancer?", "What should I do?"],
+      "responses": [
+        "I am an educational AI tool and **cannot provide medical diagnoses or advice**. Please consult a qualified healthcare professional for any medical concerns."
+      ]
+    }
+  ]
+}
